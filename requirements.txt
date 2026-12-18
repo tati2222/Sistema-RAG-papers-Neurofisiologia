@@ -1,6 +1,1 @@
-streamlit
-langchain
-langchain-community
-sentence-transformers
-faiss-cpu
-llama-cpp-python
+google-genai

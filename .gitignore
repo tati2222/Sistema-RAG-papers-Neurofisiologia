@@ -1,18 +1,12 @@
-# Entornos
-venv/
-.env
-
-# Datos
-papers/
-rag_index_neuro/
+# Datos indexados (manuales, papers, fragmentos de texto) — no van al repo por copyright.
+# Viven solo en Google Drive del usuario.
+rag_data/
+neurofisio_rag_data.zip
+*.env
 
 # Python
 __pycache__/
 *.pyc
 
-# Streamlit
-.streamlit/
-
-# Modelos LLM
-models/
-*.gguf
+# Colab
+.ipynb_checkpoints/
